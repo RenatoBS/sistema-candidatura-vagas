@@ -29,9 +29,9 @@
     ]
   },
   "devDependencies": {
-    "@types/node": "^22.13.10",
-    "prettier": "^3.5.3",
-    "turbo": "^2.5.0",
-    "typescript": "^5.8.2"
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "turbo": "^2.11.13",
+    "typescript": "^7.0.2"
   }
 }
